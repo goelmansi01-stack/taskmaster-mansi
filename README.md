@@ -195,8 +195,3 @@ curl -X POST http://localhost:4000/api/tasks \
 
 - Optional extensions (real-time notifications, AI-assisted task generation) are intentionally out of scope in this version.
 - Uploaded files are stored locally under `uploads/`.
-
-## Repository
-
-Public GitHub repository:  
-`https://github.com/goelmansi01-stack/taskmaster.git`
